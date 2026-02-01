@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Form -->
+    <div class="form">
+      <h2>Enter Details</h2>
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="text" id="role" placeholder="Role / Title">
+      <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+      <textarea id="experience" placeholder="Experience"></textarea>
+      <textarea id="education" placeholder="Education"></textarea>
+
+      <button onclick="generateResume()">Preview Resume</button>
+      <button onclick="downloadPDF()" class="download">Download PDF</button>
+    </div>
+
+    <!-- Preview -->
+    <div class="preview" id="resume">
+      <h1 id="pname">Your Name</h1>
+      <h3 id="prole">Your Role</h3>
+
+      <h4>Skills</h4>
+      <p id="pskills">---</p>
+
+      <h4>Experience</h4>
+      <p id="pexp">---</p>
+
+      <h4>Education</h4>
+      <p id="pedu">---</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

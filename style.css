@@ -1,0 +1,57 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f2f2f2;
+  padding:20px;
+}
+
+.container{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.form, .preview{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.1);
+  flex:1;
+  min-width:300px;
+}
+
+input, textarea{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  border:none;
+  border-radius:6px;
+  background:#2f80ed;
+  color:#fff;
+  cursor:pointer;
+}
+
+button.download{
+  background:#27ae60;
+}
+
+.preview h1{
+  font-size:28px;
+}
+
+.preview h4{
+  margin-top:15px;
+}
